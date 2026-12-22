@@ -1,0 +1,4 @@
+interface:
+  display_name: "Книга на ночь"
+  short_description: "Личное чтение с паузами и ясной сменой сцен"
+  default_prompt: "Используй $bedtime-book-companion: продолжи с последней понятной сцены."
